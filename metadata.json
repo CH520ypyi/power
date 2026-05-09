@@ -1,0 +1,6 @@
+{
+  "name": "State Grid Utility App",
+  "description": "A mobile electricity management app with multi-language support (EN, ZH, AM).",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
